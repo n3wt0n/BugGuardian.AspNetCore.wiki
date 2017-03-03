@@ -2,7 +2,7 @@
 To assign the settings using the configuration file, just edit the appsettings.json file.
 
 Add this section:
-```Xml
+```Json
 "BugGuardian": {
     "Url": "VSTS_OR_TFS_URL",
     "Username": "USERNAME",
