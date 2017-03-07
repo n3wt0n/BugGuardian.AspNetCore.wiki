@@ -17,7 +17,7 @@ Of course, if you want the unhandled exception to be reported like a Task work i
 app.UseBugGuardianTaskExceptionHandler(Configuration.GetSection("BugGuardian"));
 ```
   
-Both Middleware have an overload that accepts an array of string to set custom tags on the reported Work Items:
+Both Middlewares have an overload that accepts an array of string to set custom tags on the reported Work Items:
 
 ```CSharp
 app.UseBugGuardianBugExceptionHandler(Configuration.GetSection("BugGuardian"), new string[]{ "myTag1", "mytag2" });
