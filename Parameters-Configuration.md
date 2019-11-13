@@ -9,7 +9,8 @@ Add this section:
     "Password": "PASSWORD",
     "CollectionName": "COLLECTION_OR_ORGANIZATION_NAME",
     "ProjectName": "TEAM_PROJECT_NAME",
-    "AvoidMultipleReport": true
+    "AvoidMultipleReport": true,
+    "AssignToCurrentIteration": true
 }
 ```
 
@@ -35,3 +36,5 @@ In both cases, the user must have the permission to create work items on the pro
 **ProjectName**: the name of the Team Project in which you want to create the bugs/tasks
 
 **AvoidMultipleReport**: optional. When set to true, if the same exception is thrown multiple times it will be reported only once to AzDO/TFS and a counter will be increased (in the Bug title and in its history). When set to false, if the same exception is thrown more than once it will be reported every time as a new bug. Default value is true.
+
+**AssignToCurrentIteration**: optional. When set to true, the task/bug created will be automatically assigned at the current iteration/sprint.
