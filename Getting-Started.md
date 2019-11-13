@@ -5,7 +5,7 @@ It automates the process of handling unhandled exceptions allowing to report the
 
 To know more about *BugGuardian* take a look at [its documentation](https://github.com/n3wt0n/BugGuardian/wiki).
 
-## ## Middleware
+## Middleware
 **BugGuardian.AspNetCore** provides two different Middlewares to automatically intercept unhandled exception:
 
 + BugGuardianBugMiddleware: it reports the unhandled exception as Bug
