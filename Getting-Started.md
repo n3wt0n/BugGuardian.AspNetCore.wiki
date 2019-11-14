@@ -1,5 +1,5 @@
 # Getting Started
-**BugGuardian.AspNetCore** is the official *BugGuardian* extension for integrating it into your ASP.NET Core web application..
+**BugGuardian.AspNetCore** is the official *BugGuardian* extension for integrating it into your ASP.NET Core web applications.
 
 It automates the process of handling unhandled exceptions allowing to report them as Bug or Task work item to Team Project hosted on *Azure DevOps, Azure DevOps Server and Team Foundation Server 2015, 2017, 2018*.
 
